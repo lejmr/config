@@ -1,6 +1,7 @@
 # Configuration library for JVM languages.
 
 [![Build Status](https://github.com/lightbend/config/actions/workflows/ci.yml/badge.svg)](https://github.com/lightbend/config/actions/workflows/ci.yml)
+[![HOCON conformance](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/lightbend/config/hocon-badge/hocon.json)](https://github.com/lightbend/config/actions/workflows/hocon-conformance.yml)
 
 ## Overview
 
